@@ -1,0 +1,2 @@
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Debug\DeviceMonitorService.csproj.AssemblyReference.cache
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Debug\DeviceMonitorService.csproj.CoreCompileInputs.cache

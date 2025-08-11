@@ -1,0 +1,12 @@
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMonitorService.csproj.AssemblyReference.cache
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMonitorService.csproj.CoreCompileInputs.cache
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe.config
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.pdb
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\System.Data.SqlClient.dll
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\System.Data.SqlClient.xml
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMonitorService.DeviceMonitorService.resources
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMonitorService.csproj.GenerateResource.cache
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMo.8592680A.Up2Date
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMonitorService.exe
+C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\obj\Release\DeviceMonitorService.pdb

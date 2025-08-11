@@ -1,0 +1,39 @@
+﻿Installing assembly 'C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.InstallLog
+   assemblypath = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
+Installing service DeviceMonitorService...
+Service DeviceMonitorService has been successfully installed.
+Creating EventLog source DeviceMonitorService in log Application...
+Committing assembly 'C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.InstallLog
+   assemblypath = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
+Installing assembly 'C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.InstallLog
+   assemblypath = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
+Installing service DeviceMonitorService...
+Service DeviceMonitorService has been successfully installed.
+Creating EventLog source DeviceMonitorService in log Application...
+Committing assembly 'C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.InstallLog
+   assemblypath = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
+Installing assembly 'C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.InstallLog
+   assemblypath = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
+Installing service DeviceMonitorService...
+Service DeviceMonitorService has been successfully installed.
+Creating EventLog source DeviceMonitorService in log Application...
+Committing assembly 'C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.InstallLog
+   assemblypath = C:\Users\PC-USER\source\repos\DeviceMonitorService\DeviceMonitorService\bin\Release\DeviceMonitorService.exe
